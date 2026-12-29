@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="#FFFFFF">
+
+    <!-- Animal -->
+    <TextView
+        android:id="@+id/txtAnimal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Animal"
+        android:textStyle="bold"
+        android:textSize="16sp" />
+
+    <!-- Symptoms -->
+    <TextView
+        android:id="@+id/txtSymptoms"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Symptoms"
+        android:layout_marginTop="4dp"/>
+
+    <!-- Number affected -->
+    <TextView
+        android:id="@+id/txtNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Affected"
+        android:layout_marginTop="2dp"/>
+
+    <!-- Date -->
+    <TextView
+        android:id="@+id/txtDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Date"
+        android:layout_marginTop="2dp"/>
+
+    <TextView
+        android:id="@+id/txtLocation"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Location: Unknown Farm"
+        android:textStyle="italic"
+        android:textColor="#616161"
+        android:layout_marginTop="2dp"/>
+
+    <!-- Status -->
+    <TextView
+        android:id="@+id/txtStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Status"
+        android:textStyle="bold"
+        android:textColor="#FF9800"
+        android:layout_marginTop="4dp"/>
+
+    <!-- BUTTONS (VERTICAL / COLUMN) -->
+
+    <Button
+        android:id="@+id/btnSchedule"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Schedule Visit"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="#1976D2"
+        android:textColor="#FFFFFF"/>
+
+    <Button
+        android:id="@+id/btnAdvice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Send Advice"
+        android:layout_marginTop="6dp"
+        android:backgroundTint="#FFA000"
+        android:textColor="#FFFFFF"/>
+
+    <Button
+        android:id="@+id/btnDone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mark Done"
+        android:layout_marginTop="6dp"
+        android:backgroundTint="#2E7D32"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>

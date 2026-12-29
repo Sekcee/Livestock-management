@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".NewReportsFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/txtNewReportsTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="New Reports"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:padding="16dp"
+            android:gravity="center"
+            android:background="#6200EE"
+            android:textColor="#FFFFFF" />
+
+        <!-- Content Area -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <!-- RecyclerView for reports -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recycler_reports"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="10dp" />
+
+            <!-- Empty message -->
+            <TextView
+                android:id="@+id/txtEmpty"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="No reports available"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:visibility="gone"
+                android:layout_gravity="center" />
+
+            <com.google.android.material.floatingactionbutton.FloatingActionButton
+                android:id="@+id/fab_add_report"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom|end"
+                android:layout_margin="16dp"
+                android:src="@android:drawable/ic_dialog_alert"
+                app:backgroundTint="#E53935"
+                app:tint="@android:color/white" />
+
+        </FrameLayout>
+
+    </LinearLayout>
+
+    <!-- FLOATING ACTION BUTTON (WhatsApp style add button) -->
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
